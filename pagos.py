@@ -106,3 +106,5 @@ def consultar_pago_estancia(id_estancia):
                 LIMIT 1;
             """, (id_estancia,))
             return cursor.fetchone()
+
+
